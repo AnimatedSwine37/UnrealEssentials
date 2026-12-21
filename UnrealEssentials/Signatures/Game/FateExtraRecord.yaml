@@ -1,0 +1,6 @@
+# Fate: Extra Record
+EngineVersion: "UE_4_27"
+ExecutableName: "Record-<DistVersion>-Shipping"
+Signatures:
+  PakOpenAsyncRead:
+    signatures: "40 53 55 56 41 56 41 57 48 81 EC 90 00 00 00"
